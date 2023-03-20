@@ -5,4 +5,4 @@
 
 * [Cenário de Negócio](https://github.com/paulincech/Projeto-soft/wiki/Cen%C3%A1rio-de-neg%C3%B3cio)
 
-* [Sobre] (https://github.com/paulincech/Projeto-soft/wiki/Sobre)
+* [Sobre](https://github.com/paulincech/Projeto-soft/wiki/Sobre)
