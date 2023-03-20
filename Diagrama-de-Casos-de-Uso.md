@@ -1,5 +1,5 @@
 [Diagrama de casos de uso](https://i.imgur.com/zDqThv8.png)
-* [Cenário de negócio]
+* [Cenário de negócio](https://github.com/paulincech/Projeto-soft/wiki/Cen%C3%A1rio-de-neg%C3%B3cio)
 
 ![](https://i.imgur.com/zDqThv8.png)
 
