@@ -10,3 +10,6 @@
 * [Diagrama de casos de uso](https://github.com/paulincech/Projeto-soft/wiki/Diagrama-de-Casos-de-Uso)
 
 * [Diagrama de sequência](https://github.com/paulincech/Projeto-soft/wiki/Diagramas-de-sequ%C3%AAncia)
+
+
+* [Diagrama de classes](https://github.com/paulincech/Projeto-soft/wiki/Diagrama-de-classes)
