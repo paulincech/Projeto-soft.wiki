@@ -1,7 +1,7 @@
 # Antedeguemon
 
 
-* [Criadores](https://github.com/paulincech/Projeto-soft/wiki/Criador)
+* [Criadores](https://github.com/paulincech/Projeto-soft/wiki/Criadores)
 
 * [Sobre](https://github.com/paulincech/Projeto-soft/wiki/Sobre)
 
